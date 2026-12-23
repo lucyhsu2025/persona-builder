@@ -1,0 +1,14 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+cases/
+data/china-brands.txt
+data/global-brands.txt
+outputs/clustered_china.csv
+outputs/clustered_global.csv
+outputs/clustered_global_k4.csv
+outputs/problem_skin_notes.md
+CLAUDE.md
